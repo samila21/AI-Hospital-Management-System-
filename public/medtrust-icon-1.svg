@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleDesc">
+  <title id="titleDesc">MedTrust Icon</title>
+  <!-- Shield -->
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#2fa4d8"/>
+      <stop offset="100%" stop-color="#0b7bbf"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="48" fill="transparent"/>
+  <g transform="translate(50,40)">
+    <path d="M150 0 L280 48 L280 148 C280 240 210 300 150 340 C90 300 20 240 20 148 L20 48 Z" fill="url(#g)"/>
+    <!-- White medical cross centered in the shield -->
+    <g transform="translate(80,80)">
+      <rect x="70" y="20" width="40" height="120" rx="6" ry="6" fill="#ffffff"/>
+      <rect x="40" y="50" width="120" height="40" rx="6" ry="6" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>

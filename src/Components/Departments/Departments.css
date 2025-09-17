@@ -1,0 +1,43 @@
+.departments-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.departments-section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.departments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.department-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.department-card:hover {
+  background: #e9ecef;
+  transform: translateY(-5px);
+}
+
+.department-card .icon {
+  font-size: 40px;
+  color: maroon;
+  margin-bottom: 10px;
+}
+
+.department-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.department-card p {
+  font-size: 14px;
+  color: #555;
+}

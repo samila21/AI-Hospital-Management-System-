@@ -1,0 +1,172 @@
+
+.about-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Tabs */
+.about-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.about-tabs button {
+  padding: 10px 20px;
+  border: none;
+  background: #e9ecef;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.about-tabs button.active,
+.about-tabs button:hover {
+  background: #740101;
+  color: white;
+}
+
+/* About Hospital Section */
+.about-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.about-img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  margin-bottom: 15px;
+  color: maroon;
+}
+
+.about-text h3 {
+  margin-top: 20px;
+  color: black;
+}
+
+/* Quality & Safety */
+.about-quality {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-quality h2 {
+  color: #660a00;
+  margin-bottom: 20px;
+}
+
+/* Doctors Section */
+.about-doctors {
+  text-align: center;
+}
+
+.about-doctors h2 {
+  color: #6d0101;
+  margin-bottom: 20px;
+}
+
+.doctor-filters {
+  margin: 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.filter-btn {
+  padding: 10px 15px;
+  border: 1px solid #800101;
+  border-radius: 5px;
+  background: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background:rgb(241, 196, 196);
+  color: #460202;
+}
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.doctor-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  width: 300px;
+  max-width: 100%;
+  margin: 15px auto;
+overflow: hidden;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+}
+
+.doctor-img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* 🌍 Responsive Design */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-img {
+    margin: auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .about-tabs {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .doctor-grid {
+    grid-template-columns: 1fr; /* Single column */
+  }
+
+  .doctor-img {
+    height: 280px;
+  }
+
+  .filter-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
